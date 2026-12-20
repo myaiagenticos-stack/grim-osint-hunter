@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grim-osint-hunter"
+version = "1.0.0"
+description = "GRIM OSINT Hunter — polite public-profile username search across 150+ sites and HIBP breach-metadata checks with your own API key. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "MirzaCyberHub (Usman Mirza)" },
+]
+keywords = ["osint", "username-search", "hibp", "breach-check", "security", "mcp"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Internet",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+grim-hunter = "grim_hunter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/myaiagenticos-stack/grim-osint-hunter"
+Repository = "https://github.com/myaiagenticos-stack/grim-osint-hunter"
+Issues = "https://github.com/myaiagenticos-stack/grim-osint-hunter/issues"
+
+[tool.setuptools]
+packages = ["grim_hunter"]
+
+[tool.setuptools.package-data]
+grim_hunter = ["data/*.json"]
