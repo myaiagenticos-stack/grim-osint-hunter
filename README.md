@@ -1,5 +1,12 @@
 # GRIM OSINT Hunter ♾️
 
+[![Release](https://img.shields.io/github/v/release/myaiagenticos-stack/grim-osint-hunter?color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack/grim-osint-hunter/releases/latest) [![Stars](https://img.shields.io/github/stars/myaiagenticos-stack/grim-osint-hunter?color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack/grim-osint-hunter/stargazers) [![License](https://img.shields.io/github/license/myaiagenticos-stack/grim-osint-hunter?color=16A34A&labelColor=07120D)](LICENSE) [![CI](https://github.com/myaiagenticos-stack/grim-osint-hunter/actions/workflows/ci.yml/badge.svg)](https://github.com/myaiagenticos-stack/grim-osint-hunter/actions/workflows/ci.yml)
+
+![GRIM OSINT Hunter demo](docs/demo.png)
+
+🚀 **Quickstart:** `pipx install git+https://github.com/myaiagenticos-stack/grim-osint-hunter` then `grim-hunter username torvalds` — username search is free; breach check needs your own (paid) HIBP API key.
+
+
 **Find where a username exists in public — and whether an email appears in known breaches. Politely, transparently, and with zero dependencies.**
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
@@ -64,7 +71,7 @@ Requires **Python 3.11 or newer**.
 ### Option A — pipx (recommended for CLI tools)
 
 ```bash
-pipx install grim-osint-hunter
+pipx install git+https://github.com/myaiagenticos-stack/grim-osint-hunter
 # or from a local checkout:
 pipx install .
 ```
@@ -240,3 +247,8 @@ Linux Systems Engineer | AI Agent Architect.
 [MIT](LICENSE) — Copyright (c) 2026 MirzaCyberHub (Usman Mirza).
 Per the MIT license, the copyright notice must be retained in all copies or
 substantial portions of the software — that retained notice is the required credit.
+---
+## 🧬 MirzaCyberHub Ecosystem
+[GRIM](https://github.com/myaiagenticos-stack/grim) · [GRIM Network](https://github.com/myaiagenticos-stack/grim-network) · [Binary Triage](https://github.com/myaiagenticos-stack/binary-triage) · [RouterSploit 2026](https://github.com/myaiagenticos-stack/routersploit-2026) · [GRIM OSINT Hunter](https://github.com/myaiagenticos-stack/grim-osint-hunter) · [👤 Profile](https://github.com/myaiagenticos-stack)
+
+⭐ If this tool helps you, a star helps other researchers find it.

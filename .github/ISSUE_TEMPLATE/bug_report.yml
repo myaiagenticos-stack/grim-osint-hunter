@@ -1,0 +1,12 @@
+name: Bug report
+description: Something is broken
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: Exact command, output, expected vs actual}
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: Environment, description: OS/distro, Python/Rust version, tool version}
+    validations: {required: true}
